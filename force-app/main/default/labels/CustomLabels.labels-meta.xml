@@ -5315,6 +5315,13 @@ Contact Copado Support for assistance in enabling this feature.</value>
         <value>Git Initialization started, You can follow the progress from the Job Execution record: {0}</value>
     </labels>
     <labels>
+        <fullName>Git_Integration_Test</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Git integration test</shortDescription>
+        <value>test git integration</value>
+    </labels>
+    <labels>
         <fullName>Git_Repository</fullName>
         <categories>Initialize Git Repo with SFDX Project</categories>
         <language>en_US</language>
